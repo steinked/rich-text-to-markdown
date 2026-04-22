@@ -1,4 +1,5 @@
-import { useState, useRef, ClipboardEvent } from 'react';
+import { useState, useRef } from 'react';
+import type { ClipboardEvent } from 'react';
 import TurndownService from 'turndown';
 import './index.css';
 
